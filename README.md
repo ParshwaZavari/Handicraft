@@ -15,14 +15,15 @@ The main objective of this project is to provide a digital platform for artisans
 - Simple and user-friendly interface  
 - Handicraft product showcase  
 - Responsive design for mobile and desktop  
-- Secure authentication system  
+- Secure payment option (COD / Online Payment)
+- A confirmation email is sent after the order is placed successfully.
 
 ## Technologies Used
 - HTML  
 - CSS  
 - JavaScript  
 - Python (Django)  
-- SQLite / MySQL  
+- SQLite   
 - Bootstrap  
 
 ## Project Purpose
